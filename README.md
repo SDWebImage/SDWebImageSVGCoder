@@ -76,6 +76,8 @@ SDWebImageSVGCoder is available through [Carthage](https://github.com/Carthage/C
 github "SDWebImage/SDWebImageSVGCoder"
 ```
 
+Xcode project builds, including Carthage builds, target iOS 15 or watchOS 9 only when using the corresponding 27.x SDK. Deployment targets for earlier SDKs, Swift Package Manager, and CocoaPods are unchanged.
+
 #### Swift Package Manager
 
 SDWebImageSVGCoder is available through [Swift Package Manager](https://swift.org/package-manager).
